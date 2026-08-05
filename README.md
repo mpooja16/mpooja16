@@ -338,8 +338,8 @@ I'm actively looking to contribute to open-source projects in AI, machine learni
 
 <div align="center">
 
-<!-- GitHub Stats & Streak Cards side by side -->
-<img src="https://github-readme-stats.vercel.app/api?username=mpooja16&show_icons=true&theme=tokyonight&bg_color=0F172A&title_color=A78BFA&text_color=E9E4F5&icon_color=7C3AED&border_color=7C3AED&hide_border=false" height="170" alt="GitHub Stats" />
+<!-- Streak Cards side by side -->
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mpooja16&theme=tokyonight&background=0F172A&stroke=7C3AED&ring=A78BFA&fire=7C3AED&currStreakNum=A78BFA&sideNums=E9E4F5&sideLabels=A78BFA&dates=E9E4F5&hide_border=false&border=7C3AED" height="170" alt="GitHub Streak" />
 
 <br><br>
