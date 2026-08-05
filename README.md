@@ -337,12 +337,7 @@ I'm actively looking to contribute to open-source projects in AI, machine learni
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mpooja16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=60A5FA&icon_color=2563EB&text_color=C7E9FF" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mpooja16&theme=tokyonight&hide_border=true&background=0F172A&stroke=2563EB&ring=2563EB&fire=60A5FA&currStreakLabel=C7E9FF" width="48%"/>
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mpooja16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=60A5FA&text_color=C7E9FF" width="48%"/>
+<img src="https://streak-stats.demolab.com?user=mpooja16&theme=tokyonight&hide_border=true&background=0F172A&stroke=2563EB&ring=60A5FA&fire=60A5FA&currStreakLabel=C7E9FF" width="48%"/>
 
 <br><br>
 
@@ -355,7 +350,6 @@ I'm actively looking to contribute to open-source projects in AI, machine learni
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:A78BFA,100:000000&height=3&width=100%"/>
 
 <br>
-
 <!-- Footer -->
 <div align="center">
 
