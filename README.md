@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=8&color=0:000000,50:7C3AED,100:000000"/>
 <br>
-<!-- Glassmorphism-style nav bar (static — GitHub Markdown does not execute CSS/JS) -->
+<!-- Glassmorphism-style nav bar -->
 <table align="center" style="border:none;">
 <tr>
 <td align="center">
@@ -333,15 +333,19 @@ I'm actively looking to contribute to open-source projects in AI, machine learni
 
 <br>
 
+<a id="github-analytics"></a>
 ## GitHub Analytics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=mpooja16&theme=tokyonight&hide_border=true&background=0F172A&stroke=2563EB&ring=60A5FA&fire=60A5FA&currStreakLabel=C7E9FF" width="48%"/>
+<!-- GitHub Stats & Streak Cards side by side -->
+<img src="https://github-readme-stats.vercel.app/api?username=mpooja16&show_icons=true&theme=tokyonight&bg_color=0F172A&title_color=A78BFA&text_color=E9E4F5&icon_color=7C3AED&border_color=7C3AED&hide_border=false" height="170" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mpooja16&theme=tokyonight&background=0F172A&stroke=7C3AED&ring=A78BFA&fire=7C3AED&currStreakNum=A78BFA&sideNums=E9E4F5&sideLabels=A78BFA&dates=E9E4F5&hide_border=false&border=7C3AED" height="170" alt="GitHub Streak" />
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mpooja16&theme=tokyo-night&hide_border=true&bg_color=0F172A&color=60A5FA&line=2563EB&point=C7E9FF" width="97%"/>
+<!-- Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mpooja16&theme=tokyo-night&bg_color=0F172A&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=false&border=7C3AED" width="98%" alt="GitHub Activity Graph" />
 
 </div>
 
@@ -359,7 +363,6 @@ I'm actively looking to contribute to open-source projects in AI, machine learni
 <a href="https://portfolio-site-redes-pooja.bolt.host/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-141021?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" />
 </a>
-
 
 <br><br>
 
