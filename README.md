@@ -46,7 +46,7 @@ Final year B.Tech Artificial Intelligence and Data Science Student</h2>
 
 ## About Me
 
-Final-year B.Tech student in **Artificial Intelligence & Data Science** at GKM College of Engineering and Technology, Anna University — currently holding a CGPA of **8.87 / 10**.
+Final-year B.Tech student in **Artificial Intelligence & Data Science** at GKM College of Engineering and Technology, Anna University.
 
 Over four internships spanning machine learning, data science, and AI development, I've moved from academic concepts to shipping working systems — from computer vision pipelines to full-stack AI-powered platforms. I care about **intelligent systems that solve real problems**, not just models that perform well on paper.
 
