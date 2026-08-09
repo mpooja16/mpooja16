@@ -59,7 +59,7 @@ I'm looking to bring that mindset to a team building serious AI products.
 <table align="center">
 <tr>
 <td align="center" width="200"><b>🎓 Education</b><br/><sub>B.Tech AI & DS · Final Year</sub></td>
-<td align="center" width="200"><b>📊 CGPA</b><br/><sub>8.87 / 10</sub></td>
+<td align="center" width="200"><b>📊 CGPA</b><br/><sub>8.5 / 10</sub></td>
 <td align="center" width="200"><b>💼 Internships</b><br/><sub>4 Completed</sub></td>
 <td align="center" width="200"><b>🎯 Focus</b><br/><sub>AI / ML / GenAI</sub></td>
 </tr>
