@@ -344,8 +344,8 @@ I'm actively looking to contribute to open-source projects in AI, machine learni
 
 <br><br>
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mpooja16&theme=tokyo-night&bg_color=0F172A&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=false&border=7C3AED" width="98%" alt="GitHub Activity Graph" />
+<!-- GitHub Activity -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mpooja16&theme=tokyonight" width="98%" alt="GitHub Profile Activity" />
 
 </div>
 
